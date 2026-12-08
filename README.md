@@ -322,12 +322,12 @@ Selesai, sampai jumpa.
 
 | Dokumen | Link file |
 |---|---|
-| Usulan masalah | [docs/usulan-masalah.pdf](docs/usulan-masalah.pdf) |
-| Rancangan | [docs/rancangan.pdf](docs/rancangan.pdf) |
-| Laporan | [docs/laporan.pdf](docs/laporan.pdf) |
-| Pengujian | [docs/pengujian.pdf](docs/pengujian.pdf) |
-| Catatan proses | [docs/catatan-proses.pdf](docs/catatan-proses.pdf) |
-| Pernyataan penggunaan AI | [docs/penggunaan-ai.pdf](docs/penggunaan-ai.pdf) |
+| Usulan masalah | [docs/usulan-masalah.pdf](docs/Usulan Masalah.pdf) |
+| Rancangan | [docs/rancangan.pdf](docs/Rancangan dan Progress (1).pdf) |
+| Laporan | [docs/laporan.pdf](docs/Laporan Akhir.pdf) |
+| Pengujian | [docs/pengujian.pdf](docs/Pengujian Program.pdf) |
+| Catatan proses | [docs/catatan-proses.pdf](docs/Catatan Progres.pdf) |
+| Pernyataan penggunaan AI | [docs/penggunaan-ai.pdf](docs/Penggunaan ai.pdf) |
 
 ## 6. Video Presentasi
 
@@ -348,4 +348,4 @@ Selesai, sampai jumpa.
 ## 8. Sumber Pustaka dan Kode
 
 - Pustaka standar C: `stdio.h` dan `string.h` (`printf`, `scanf`, `fgets`, `strchr`, `strlen`).
-- Penggunaan AI dijelaskan di [Pernyataan Penggunaan AI](LINK_FILE_PENGGUNAAN_AI).
+- Penggunaan AI dijelaskan di [Pernyataan Penggunaan AI](docs/Penggunaan ai.pdf).
