@@ -320,14 +320,14 @@ Selesai, sampai jumpa.
 
 ## 5. Dokumen dan Link
 
-| Dokumen | Link |
+| Dokumen | Link file |
 |---|---|
-| Usulan Masalah | [Usulan_Masalah.pdf](LINK_FILE_USULAN) |
-| Rancangan | [Rancangan](LINK_FILE_RANCANGAN) |
-| Laporan Akhir | [Laporan_Akhir.pdf](LINK_FILE_LAPORAN) |
-| Pengujian | [Pengujian](LINK_FILE_PENGUJIAN) |
-| Catatan Proses | [Catatan Proses](LINK_FILE_CATATAN) |
-| Pernyataan Penggunaan AI | [Penggunaan AI](LINK_FILE_PENGGUNAAN_AI) |
+| Usulan masalah | [docs/usulan-masalah.pdf](docs/usulan-masalah.pdf) |
+| Rancangan | [docs/rancangan.pdf](docs/rancangan.pdf) |
+| Laporan | [docs/laporan.pdf](docs/laporan.pdf) |
+| Pengujian | [docs/pengujian.pdf](docs/pengujian.pdf) |
+| Catatan proses | [docs/catatan-proses.pdf](docs/catatan-proses.pdf) |
+| Pernyataan penggunaan AI | [docs/penggunaan-ai.pdf](docs/penggunaan-ai.pdf) |
 
 ## 6. Video Presentasi
 
