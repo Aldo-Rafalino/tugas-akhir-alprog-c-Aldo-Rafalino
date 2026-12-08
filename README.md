@@ -95,16 +95,12 @@ Program terminal berbahasa C yang menyimpan kontak layanan (nama, jenis, nomor t
 
 ### Perintah Kompilasi
 ```bash
-gcc ISI_NAMA_FILE.c -o katalog_kos
+gcc src/main.c -o program -Wall
 ```
 
 ### Cara Menjalankan
 ```bash
-# Linux / macOS
-./katalog_kos
-
-# Windows
-katalog_kos.exe
+cd src .\main.exe
 ```
 
 ### Contoh Penggunaan
