@@ -89,9 +89,9 @@ Program terminal berbahasa C yang menyimpan kontak layanan (nama, jenis, nomor t
 
 ### Lingkungan Pengujian
 - Bahasa: C
-- Compiler: `ISI_COMPILER` (contoh: GCC versi `ISI_VERSI`)
-- Sistem operasi: `ISI_OS` (contoh: Windows 11 / Ubuntu)
-- Editor: `ISI_EDITOR` (contoh: VS Code)
+- Compiler: gcc (Rev3, Built by MSYS2 project) 16.2
+- Sistem operasi: Windows 11
+- Editor: Vs code
 
 ### Perintah Kompilasi
 ```bash
@@ -176,5 +176,4 @@ Ketemu 1 kontak jenis Makan.
 ## 7. Sumber Pustaka dan Kode
 
 - Pustaka standar C: `stdio.h` dan `string.h` (`printf`, `scanf`, `fgets`, `strchr`, `strlen`).
-- `ISI_SUMBER_LAIN` (buku/situs/materi kuliah yang kamu pakai, termasuk bagaimana kamu memakainya).
 - Penggunaan AI dijelaskan di [Pernyataan Penggunaan AI](LINK_FILE_PENGGUNAAN_AI).
