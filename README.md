@@ -97,22 +97,17 @@
 
 ## 3. Lingkungan, Kompilasi, dan Cara Menjalankan
 
-**Lingkungan pengujian**
+Lingkungan pengujian
 - Compiler: gcc (Rev3, Built by MSYS2 project) 16.2
 - Sistem operasi: Windows 11
 - Editor: VS Code
 
-```
 
-**Kompilasi** (dari folder utama repo)
-```bash
+Kompilasi (dari folder utama repo)
 gcc src/main.c -o program -Wall
-```
 
-**Menjalankan**
-```powershell
+Menjalankan
 .\program.exe
-```
 
 Kompilasi dengan `-Wall` selesai tanpa warning.
 
