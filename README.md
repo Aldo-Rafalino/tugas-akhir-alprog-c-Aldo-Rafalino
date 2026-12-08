@@ -1,7 +1,5 @@
 # Katalog Kontak & Layanan Darurat Kost
 
-| | |
-|---|---|
 | **Nama** | Aldo Rafalino |
 | **Kelas** | MKB 1A, Algoritma dan Pemrograman Bahasa C |
 
