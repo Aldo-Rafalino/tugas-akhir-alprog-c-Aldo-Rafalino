@@ -324,7 +324,7 @@ Selesai, sampai jumpa.
 
 ## 6. Video Presentasi
 
-[Tonton video presentasi](LINK_VIDEO)
+[Tonton video presentasi](https://youtu.be/nZeV3c6tY3s?si=5_xFZGbXlr3aDnpY)
 
 ---
 
